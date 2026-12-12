@@ -1,16 +1,40 @@
 # blender-aquarium
 
-水族館ギャラリー（cda-social/aquarium、CC0 1.0）の three.js キット全211件を Blender 5.3.1 へ移植したプロジェクトです。形とテクスチャを移植したもので、元のモーションコードは含みません。
+なちゃっと水族館さんのモデルギャラリーのデータを、Blenderに移植したものです。
+移植には、無料で使える生成AI「Muse Ember 1.1」（Meta）を使いました。
+
+## スペシャルサンクス
+
+**なちゃっと水族館さん**
+https://cda-social.github.io/aquarium/models-gallery.html
+
+すてきなモデルを、だれでも自由に使えるCC0で公開してくださっています。心より感謝申し上げます。
 
 ## 中身
 
-- blends/<tab>/ — タブごとの .blend とプレビューPNG（480x360）
-  - sea（海水魚75）、fresh（淡水魚43）、plush（ぬいぐるみ3）、other（その他4）、objects（オブジェクト27）
-  - reef（熱帯海水魚23）と tropical（熱帯淡水魚36）はクラウド環境側で移植し、後から追加します
-- INDEX.md — 全モデル一覧（成功/失敗と理由）
-- REPORT_PORT99.md — 移植の最終報告
-- kits/ — 元キット一式（容量のためGit管理外、手元のみ）
+| フォルダ | 内容 | 件数 |
+|---|---|---|
+| `blends/sea/` | 海水魚 | 75 |
+| `blends/fresh/` | 淡水魚 | 43 |
+| `blends/plush/` | ぬいぐるみ | 3 |
+| `blends/other/` | その他 | 4 |
+| `blends/objects/` | オブジェクト | 27 |
+| `blends/reef/` | 熱帯海水魚 | 23 |
+| `blends/tropical/` | 熱帯淡水魚 | 36 |
+
+- 全211件。各モデルに `.blend` ファイルとプレビュー画像があります。
+- `INDEX.md` に全モデルの一覧があります。
+- 移植したのは形とテクスチャです。泳ぐ動きのプログラムは含みません。
+
+## 使ったもの
+
+- Blender 5.3.1
+- Muse Ember 1.1（Meta、無料枠）
 
 ## ライセンス
 
-元データは CC0 1.0 です。クレジット表記は不要です。
+元のデータは、なちゃっと水族館さんが CC0 1.0 で公開しているものです。このリポジトリも CC0 1.0 とします。
+
+## 作者
+
+坂口 真人（GitHub：omusubiman5）
