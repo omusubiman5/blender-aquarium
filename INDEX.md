@@ -1,8 +1,8 @@
 # INDEX — Blender aquarium (なちゃっと水族館, CC0 1.0)
 
-Final index of the Blender port (Port 98 — supersedes Port 99's 152-model index now that reef/tropical are ported here). Japanese names, tab order and kit ids are from
+Final index of the Blender port. Japanese names, tab order and kit ids are from
 `INVENTORY.md` (Port 00; names are the manifest's `name.ja`). Paths are relative to this
-workspace (`/home/masato/hermes-meta/work/aquarium-port/`). Status is computed from disk
+this repository. Status is computed from disk
 (blend present with valid `BLENDER` header, preview PNG present at 480x360 and non-uniform)
 and cross-checked against `REPORT_PORT_01.md` .. `REPORT_PORT_07.md` (per-tab summaries below).
 
