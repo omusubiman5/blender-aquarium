@@ -1,7 +1,7 @@
 # INDEX — Blender aquarium (なちゃっと水族館, CC0 1.0)
 
 Final index of the Blender port. Japanese names, tab order and kit ids are from
-`INVENTORY.md` (Port 00; names are the manifest's `name.ja`). Paths are relative to this
+`INVENTORY.md` (Port 00; names are the manifest's `name.ja`). Paths are relative to
 this repository. Status is computed from disk
 (blend present with valid `BLENDER` header, preview PNG present at 480x360 and non-uniform)
 and cross-checked against `REPORT_PORT_01.md` .. `REPORT_PORT_07.md` (per-tab summaries below).
