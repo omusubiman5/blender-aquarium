@@ -1,35 +1,32 @@
 # INDEX — Blender aquarium (なちゃっと水族館, CC0 1.0)
 
-Final index of the Blender port (Port 99). Japanese names, tab order and kit ids are from
+Final index of the Blender port (Port 98 — supersedes Port 99's 152-model index now that reef/tropical are ported here). Japanese names, tab order and kit ids are from
 `INVENTORY.md` (Port 00; names are the manifest's `name.ja`). Paths are relative to this
 workspace (`/home/masato/hermes-meta/work/aquarium-port/`). Status is computed from disk
 (blend present with valid `BLENDER` header, preview PNG present at 480x360 and non-uniform)
-and agrees with the per-tab reports `REPORT_PORT_01/03/05/06/07.md` (all local tabs report 0 FAIL).
+and cross-checked against `REPORT_PORT_01.md` .. `REPORT_PORT_07.md` (per-tab summaries below).
 
-Work split: this index covers the tabs ported on this machine (152 models).
-熱帯海水魚 (reef, 23) and 熱帯淡水魚 (tropical, 36) are ported in the CLOUD environment
-in parallel (`aquarium-port-cloud/`, `INDEX_CLOUD.md` there) and are NOT listed row-by-row
-below — they are not present in this workspace. Grand total across both environments: 211.
+Coverage: all 211 models (sea 75 + reef 23 + fresh 43 + tropical 36 + plush 3 + other 4 + objects 27),
+all ported in this workspace. Gallery total (Port 00): 211.
 
 ## Totals against the gallery's 211
 
-| Tab | Slug | Listed here | OK | FAIL | Gallery total | Where |
+| Tab | Slug | Models | OK | FAIL | Gallery total | Source report |
 |---|---|---|---|---|---|---|
-| 海水魚 | `sea` | 75 | 75 | 0 | 75 | this workspace |
-| 淡水魚 | `fresh` | 43 | 43 | 0 | 43 | this workspace |
-| ぬいぐるみ | `plush` | 3 | 3 | 0 | 3 | this workspace |
-| その他 | `other` | 4 | 4 | 0 | 4 | this workspace |
-| オブジェクト | `objects` | 27 | 27 | 0 | 27 | this workspace |
-| 熱帯海水魚 | `reef` | 0 (cloud) | — | — | 23 | cloud workspace `aquarium-port-cloud/` |
-| 熱帯淡水魚 | `tropical` | 0 (cloud) | — | — | 36 | cloud workspace `aquarium-port-cloud/` |
-| **Local subtotal (this INDEX.md)** | | **152** | **152** | **0** | **152** | |
-| **Grand total (local + cloud)** | | | | | **211** | 152 + 23 + 36 |
+| 海水魚 | `sea` | 75 | 75 | 0 | 75 | REPORT_PORT_01.md (reports 75 OK / 0 FAIL / 75 total) |
+| 熱帯海水魚 | `reef` | 23 | 23 | 0 | 23 | REPORT_PORT_02.md (reports 23 OK / 0 FAIL / 23 total) |
+| 淡水魚 | `fresh` | 43 | 43 | 0 | 43 | REPORT_PORT_03.md (reports 43 OK / 0 FAIL / 43 total) |
+| 熱帯淡水魚 | `tropical` | 36 | 36 | 0 | 36 | REPORT_PORT_04.md (reports 36 OK / 0 FAIL / 36 total) |
+| ぬいぐるみ | `plush` | 3 | 3 | 0 | 3 | REPORT_PORT_05.md (reports 3 OK / 0 FAIL / 3 total) |
+| その他 | `other` | 4 | 4 | 0 | 4 | REPORT_PORT_06.md (reports 4 OK / 0 FAIL / 4 total) |
+| オブジェクト | `objects` | 27 | 27 | 0 | 27 | REPORT_PORT_07.md (reports 27 OK / 0 FAIL / 27 total) |
+| **Total** | | **211** | **211** | **0** | **211** | |
 
-Contact sheets (one per local tab, preview PNGs in inventory order): `blends/lineup_sea.png` (1236x3186), `blends/lineup_fresh.png` (1236x1914), `blends/lineup_plush.png` (744x218), `blends/lineup_other.png` (990x218), `blends/lineup_objects.png` (1236x1278).
+Contact sheets (one per tab, preview PNGs in inventory order): `blends/lineup_sea.png` (1236x3186), `blends/lineup_reef.png` (1236x1066), `blends/lineup_fresh.png` (1236x1914), `blends/lineup_tropical.png` (1236x1702), `blends/lineup_plush.png` (744x218), `blends/lineup_other.png` (990x218), `blends/lineup_objects.png` (1236x1278).
 
 ## 海水魚 (sea) — 75 models, 75 OK / 0 FAIL
 
-Lineup: `blends/lineup_sea.png`
+Lineup: `blends/lineup_sea.png`  Source: `REPORT_PORT_01.md`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -109,9 +106,39 @@ Lineup: `blends/lineup_sea.png`
 | 74 | マトウダイ | 海水魚 (`sea`) | `matoudai` | `blends/sea/matoudai.blend` | `blends/sea/matoudai.png` | OK |
 | 75 | ちびのマダイ | 海水魚 (`sea`) | `chibidai` | `blends/sea/chibidai.blend` | `blends/sea/chibidai.png` | OK |
 
+## 熱帯海水魚 (reef) — 23 models, 23 OK / 0 FAIL
+
+Lineup: `blends/lineup_reef.png`  Source: `REPORT_PORT_02.md`
+
+| # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
+|---|---|---|---|---|---|---|
+| 1 | ゲーミングチンアナゴ | 熱帯海水魚 (`reef`) | `gamingchinanago` | `blends/reef/gamingchinanago.blend` | `blends/reef/gamingchinanago.png` | OK |
+| 2 | ニシキアナゴ | 熱帯海水魚 (`reef`) | `nishikianago` | `blends/reef/nishikianago.blend` | `blends/reef/nishikianago.png` | OK |
+| 3 | チンアナゴ | 熱帯海水魚 (`reef`) | `chinanago` | `blends/reef/chinanago.blend` | `blends/reef/chinanago.png` | OK |
+| 4 | ロイヤルグラマ | 熱帯海水魚 (`reef`) | `royalgramma` | `blends/reef/royalgramma.blend` | `blends/reef/royalgramma.png` | OK |
+| 5 | デバスズメダイ | 熱帯海水魚 (`reef`) | `debasuzume` | `blends/reef/debasuzume.blend` | `blends/reef/debasuzume.png` | OK |
+| 6 | アカネハナゴイ | 熱帯海水魚 (`reef`) | `akanehanagoi` | `blends/reef/akanehanagoi.blend` | `blends/reef/akanehanagoi.png` | OK |
+| 7 | ホンソメワケベラ | 熱帯海水魚 (`reef`) | `honsomewake` | `blends/reef/honsomewake.blend` | `blends/reef/honsomewake.png` | OK |
+| 8 | ソメワケヤッコ | 熱帯海水魚 (`reef`) | `somewake` | `blends/reef/somewake.blend` | `blends/reef/somewake.png` | OK |
+| 9 | メガネモチノウオ | 熱帯海水魚 (`reef`) | `napoleon` | `blends/reef/napoleon.blend` | `blends/reef/napoleon.png` | OK |
+| 10 | ハタタテハゼ | 熱帯海水魚 (`reef`) | `hatatate` | `blends/reef/hatatate.blend` | `blends/reef/hatatate.png` | OK |
+| 11 | ルリスズメダイ | 熱帯海水魚 (`reef`) | `rurisuzume` | `blends/reef/rurisuzume.blend` | `blends/reef/rurisuzume.png` | OK |
+| 12 | ナンヨウハギ | 熱帯海水魚 (`reef`) | `nanyouhagi` | `blends/reef/nanyouhagi.blend` | `blends/reef/nanyouhagi.png` | OK |
+| 13 | ウツボ | 熱帯海水魚 (`reef`) | `utsubo` | `blends/reef/utsubo.blend` | `blends/reef/utsubo.png` | OK |
+| 14 | ナンヨウツバメウオ | 熱帯海水魚 (`reef`) | `tsubameuo` | `blends/reef/tsubameuo.blend` | `blends/reef/tsubameuo.png` | OK |
+| 15 | ハリセンボン | 熱帯海水魚 (`reef`) | `harisenbon` | `blends/reef/harisenbon.blend` | `blends/reef/harisenbon.png` | OK |
+| 16 | フエヤッコダイ | 熱帯海水魚 (`reef`) | `fueyakko` | `blends/reef/fueyakko.blend` | `blends/reef/fueyakko.png` | OK |
+| 17 | カクレクマノミ | 熱帯海水魚 (`reef`) | `kakurekumanomi` | `blends/reef/kakurekumanomi.blend` | `blends/reef/kakurekumanomi.png` | OK |
+| 18 | タテジマキンチャクダイ | 熱帯海水魚 (`reef`) | `tatejima` | `blends/reef/tatejima.blend` | `blends/reef/tatejima.png` | OK |
+| 19 | キイロハギ | 熱帯海水魚 (`reef`) | `kiirohagi` | `blends/reef/kiirohagi.blend` | `blends/reef/kiirohagi.png` | OK |
+| 20 | ニシキテグリ | 熱帯海水魚 (`reef`) | `mandarin` | `blends/reef/mandarin.blend` | `blends/reef/mandarin.png` | OK |
+| 21 | モンガラカワハギ | 熱帯海水魚 (`reef`) | `mongara` | `blends/reef/mongara.blend` | `blends/reef/mongara.png` | OK |
+| 22 | トゲチョウチョウウオ | 熱帯海水魚 (`reef`) | `togecho` | `blends/reef/togecho.blend` | `blends/reef/togecho.png` | OK |
+| 23 | ミノカサゴ | 熱帯海水魚 (`reef`) | `minokasago` | `blends/reef/minokasago.blend` | `blends/reef/minokasago.png` | OK |
+
 ## 淡水魚 (fresh) — 43 models, 43 OK / 0 FAIL
 
-Lineup: `blends/lineup_fresh.png`
+Lineup: `blends/lineup_fresh.png`  Source: `REPORT_PORT_03.md`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -159,9 +186,52 @@ Lineup: `blends/lineup_fresh.png`
 | 42 | ヤリタナゴ | 淡水魚 (`fresh`) | `yaritanago` | `blends/fresh/yaritanago.blend` | `blends/fresh/yaritanago.png` | OK |
 | 43 | ニホンウナギ | 淡水魚 (`fresh`) | `unagi` | `blends/fresh/unagi.blend` | `blends/fresh/unagi.png` | OK |
 
+## 熱帯淡水魚 (tropical) — 36 models, 36 OK / 0 FAIL
+
+Lineup: `blends/lineup_tropical.png`  Source: `REPORT_PORT_04.md`
+
+| # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
+|---|---|---|---|---|---|---|
+| 1 | オスカー | 熱帯淡水魚 (`tropical`) | `oscar` | `blends/tropical/oscar.blend` | `blends/tropical/oscar.png` | OK |
+| 2 | カージナルテトラ | 熱帯淡水魚 (`tropical`) | `cardinal` | `blends/tropical/cardinal.blend` | `blends/tropical/cardinal.png` | OK |
+| 3 | ネオンテトラ | 熱帯淡水魚 (`tropical`) | `neontetra` | `blends/tropical/neontetra.blend` | `blends/tropical/neontetra.png` | OK |
+| 4 | ラミーノーズテトラ | 熱帯淡水魚 (`tropical`) | `ramynose` | `blends/tropical/ramynose.blend` | `blends/tropical/ramynose.png` | OK |
+| 5 | コリドラス・パンダ | 熱帯淡水魚 (`tropical`) | `pandacory` | `blends/tropical/pandacory.blend` | `blends/tropical/pandacory.png` | OK |
+| 6 | ペンギンテトラ | 熱帯淡水魚 (`tropical`) | `penguintetra` | `blends/tropical/penguintetra.blend` | `blends/tropical/penguintetra.png` | OK |
+| 7 | アベニーパファー | 熱帯淡水魚 (`tropical`) | `abeny` | `blends/tropical/abeny.blend` | `blends/tropical/abeny.png` | OK |
+| 8 | エレクトリックイエロー | 熱帯淡水魚 (`tropical`) | `electricyellow` | `blends/tropical/electricyellow.blend` | `blends/tropical/electricyellow.png` | OK |
+| 9 | ジャーマン・ブルー・ラム | 熱帯淡水魚 (`tropical`) | `germanram` | `blends/tropical/germanram.blend` | `blends/tropical/germanram.png` | OK |
+| 10 | クラウンローチ | 熱帯淡水魚 (`tropical`) | `clownloach` | `blends/tropical/clownloach.blend` | `blends/tropical/clownloach.png` | OK |
+| 11 | コリドラス・ステルバイ | 熱帯淡水魚 (`tropical`) | `sterbai` | `blends/tropical/sterbai.blend` | `blends/tropical/sterbai.png` | OK |
+| 12 | スマトラ | 熱帯淡水魚 (`tropical`) | `sumatra` | `blends/tropical/sumatra.blend` | `blends/tropical/sumatra.png` | OK |
+| 13 | ラスボラ・エスパエ | 熱帯淡水魚 (`tropical`) | `espei` | `blends/tropical/espei.blend` | `blends/tropical/espei.png` | OK |
+| 14 | ゼブラダニオ | 熱帯淡水魚 (`tropical`) | `zebradanio` | `blends/tropical/zebradanio.blend` | `blends/tropical/zebradanio.png` | OK |
+| 15 | ドワーフグラミー | 熱帯淡水魚 (`tropical`) | `dwarfgourami` | `blends/tropical/dwarfgourami.blend` | `blends/tropical/dwarfgourami.png` | OK |
+| 16 | ピラニア・ナッテリー | 熱帯淡水魚 (`tropical`) | `piranha` | `blends/tropical/piranha.blend` | `blends/tropical/piranha.png` | OK |
+| 17 | マーブルハチェット | 熱帯淡水魚 (`tropical`) | `hatchet` | `blends/tropical/hatchet.blend` | `blends/tropical/hatchet.png` | OK |
+| 18 | パールグラミー | 熱帯淡水魚 (`tropical`) | `pearlgourami` | `blends/tropical/pearlgourami.blend` | `blends/tropical/pearlgourami.png` | OK |
+| 19 | アジアアロワナ（紅龍） | 熱帯淡水魚 (`tropical`) | `asianarowana` | `blends/tropical/asianarowana.blend` | `blends/tropical/asianarowana.png` | OK |
+| 20 | グッピー | 熱帯淡水魚 (`tropical`) | `guppy` | `blends/tropical/guppy.blend` | `blends/tropical/guppy.png` | OK |
+| 21 | ネオンドワーフレインボー | 熱帯淡水魚 (`tropical`) | `neonrainbow` | `blends/tropical/neonrainbow.blend` | `blends/tropical/neonrainbow.png` | OK |
+| 22 | ディスカス（レッドターコイズ） | 熱帯淡水魚 (`tropical`) | `discus_turq` | `blends/tropical/discus_turq.blend` | `blends/tropical/discus_turq.png` | OK |
+| 23 | ディスカス（ブルーダイヤモンド） | 熱帯淡水魚 (`tropical`) | `discus_blue` | `blends/tropical/discus_blue.blend` | `blends/tropical/discus_blue.png` | OK |
+| 24 | ディスカス（レッドメロン） | 熱帯淡水魚 (`tropical`) | `discus_red` | `blends/tropical/discus_red.blend` | `blends/tropical/discus_red.png` | OK |
+| 25 | アピストグラマ・カカトゥオイデス | 熱帯淡水魚 (`tropical`) | `apisto` | `blends/tropical/apisto.blend` | `blends/tropical/apisto.png` | OK |
+| 26 | ソードテール | 熱帯淡水魚 (`tropical`) | `swordtail` | `blends/tropical/swordtail.blend` | `blends/tropical/swordtail.png` | OK |
+| 27 | シルバーアロワナ | 熱帯淡水魚 (`tropical`) | `silverarowana` | `blends/tropical/silverarowana.blend` | `blends/tropical/silverarowana.png` | OK |
+| 28 | オトシンクルス | 熱帯淡水魚 (`tropical`) | `otocinclus` | `blends/tropical/otocinclus.blend` | `blends/tropical/otocinclus.png` | OK |
+| 29 | チェリーバルブ | 熱帯淡水魚 (`tropical`) | `cherrybarb` | `blends/tropical/cherrybarb.blend` | `blends/tropical/cherrybarb.png` | OK |
+| 30 | アカヒレ | 熱帯淡水魚 (`tropical`) | `akahire` | `blends/tropical/akahire.blend` | `blends/tropical/akahire.png` | OK |
+| 31 | ブラックモーリー | 熱帯淡水魚 (`tropical`) | `blackmolly` | `blends/tropical/blackmolly.blend` | `blends/tropical/blackmolly.png` | OK |
+| 32 | グローライトテトラ | 熱帯淡水魚 (`tropical`) | `glowlight` | `blends/tropical/glowlight.blend` | `blends/tropical/glowlight.png` | OK |
+| 33 | プラティ | 熱帯淡水魚 (`tropical`) | `platy` | `blends/tropical/platy.blend` | `blends/tropical/platy.png` | OK |
+| 34 | コンゴテトラ | 熱帯淡水魚 (`tropical`) | `congotetra` | `blends/tropical/congotetra.blend` | `blends/tropical/congotetra.png` | OK |
+| 35 | エンゼルフィッシュ | 熱帯淡水魚 (`tropical`) | `angelfish` | `blends/tropical/angelfish.blend` | `blends/tropical/angelfish.png` | OK |
+| 36 | グラスキャット | 熱帯淡水魚 (`tropical`) | `glasscat` | `blends/tropical/glasscat.blend` | `blends/tropical/glasscat.png` | OK |
+
 ## ぬいぐるみ (plush) — 3 models, 3 OK / 0 FAIL
 
-Lineup: `blends/lineup_plush.png`
+Lineup: `blends/lineup_plush.png`  Source: `REPORT_PORT_05.md`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -171,7 +241,7 @@ Lineup: `blends/lineup_plush.png`
 
 ## その他 (other) — 4 models, 4 OK / 0 FAIL
 
-Lineup: `blends/lineup_other.png`
+Lineup: `blends/lineup_other.png`  Source: `REPORT_PORT_06.md`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -182,7 +252,7 @@ Lineup: `blends/lineup_other.png`
 
 ## オブジェクト (objects) — 27 models, 27 OK / 0 FAIL
 
-Lineup: `blends/lineup_objects.png`
+Lineup: `blends/lineup_objects.png`  Source: `REPORT_PORT_07.md`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -214,11 +284,9 @@ Lineup: `blends/lineup_objects.png`
 | 26 | サンゴ砂 | オブジェクト (`objects`) | `coral_sand` | `blends/objects/coral_sand.blend` | `blends/objects/coral_sand.png` | OK |
 | 27 | 川砂 | オブジェクト (`objects`) | `river_sand` | `blends/objects/river_sand.blend` | `blends/objects/river_sand.png` | OK |
 
-## Cloud tabs (not in this workspace)
+## Failures
 
-| Japanese name | Tab | Models | Status here |
-|---|---|---|---|
-| — (see `INDEX_CLOUD.md` in cloud workspace) | 熱帯海水魚 (`reef`) | 23 | NOT LISTED — ported in cloud environment |
-| — (see `INDEX_CLOUD.md` in cloud workspace) | 熱帯淡水魚 (`tropical`) | 36 | NOT LISTED — ported in cloud environment |
+**None.** 0 FAIL in all 211 disk checks and in every per-tab report (01–07 each report 0 FAIL).
 
-Local total: 152 listed, 152 OK, 0 FAIL. Grand total across both environments: 211 (gallery).
+Total: 211 listed, 211 OK, 0 FAIL. Gallery total: 211.
+
