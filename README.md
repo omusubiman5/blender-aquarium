@@ -28,7 +28,7 @@ https://cda-social.github.io/aquarium/models-gallery.html
 
 ## 使ったもの
 
-- Blender 5.3.1
+- Blender 4.2.3
 - Muse Ember 1.1（Meta、無料枠）
 
 ## ライセンス
