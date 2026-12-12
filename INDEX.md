@@ -1,32 +1,28 @@
-# INDEX — Blender aquarium (なちゃっと水族館, CC0 1.0)
+# INDEX — blender-aquarium（なちゃっと水族館, CC0 1.0）
 
-Final index of the Blender port. Japanese names, tab order and kit ids are from
-`INVENTORY.md` (Port 00; names are the manifest's `name.ja`). Paths are relative to
-this repository. Status is computed from disk
-(blend present with valid `BLENDER` header, preview PNG present at 480x360 and non-uniform)
-and cross-checked against `REPORT_PORT_01.md` .. `REPORT_PORT_07.md` (per-tab summaries below).
+全211件のモデル一覧です。名前・タブの順・キットIDは、なちゃっと水族館のギャラリーに合わせています。パスはこのリポジトリからの相対パスです。
+状態（OK）は、`.blend` ファイルが正しく開けることと、480×360のプレビュー画像があることで判定しています。
 
-Coverage: all 211 models (sea 75 + reef 23 + fresh 43 + tropical 36 + plush 3 + other 4 + objects 27),
-all ported in this workspace. Gallery total (Port 00): 211.
+全211件（海水魚75・熱帯海水魚23・淡水魚43・熱帯淡水魚36・ぬいぐるみ3・その他4・オブジェクト27）、失敗0件。
 
-## Totals against the gallery's 211
+## タブごとの件数
 
-| Tab | Slug | Models | OK | FAIL | Gallery total | Source report |
-|---|---|---|---|---|---|---|
-| 海水魚 | `sea` | 75 | 75 | 0 | 75 | REPORT_PORT_01.md (reports 75 OK / 0 FAIL / 75 total) |
-| 熱帯海水魚 | `reef` | 23 | 23 | 0 | 23 | REPORT_PORT_02.md (reports 23 OK / 0 FAIL / 23 total) |
-| 淡水魚 | `fresh` | 43 | 43 | 0 | 43 | REPORT_PORT_03.md (reports 43 OK / 0 FAIL / 43 total) |
-| 熱帯淡水魚 | `tropical` | 36 | 36 | 0 | 36 | REPORT_PORT_04.md (reports 36 OK / 0 FAIL / 36 total) |
-| ぬいぐるみ | `plush` | 3 | 3 | 0 | 3 | REPORT_PORT_05.md (reports 3 OK / 0 FAIL / 3 total) |
-| その他 | `other` | 4 | 4 | 0 | 4 | REPORT_PORT_06.md (reports 4 OK / 0 FAIL / 4 total) |
-| オブジェクト | `objects` | 27 | 27 | 0 | 27 | REPORT_PORT_07.md (reports 27 OK / 0 FAIL / 27 total) |
-| **Total** | | **211** | **211** | **0** | **211** | |
+| Tab | Slug | Models | OK | FAIL | Gallery total |
+|---|---|---|---|---|---|
+| 海水魚 | `sea` | 75 | 75 | 0 | 75 |
+| 熱帯海水魚 | `reef` | 23 | 23 | 0 | 23 |
+| 淡水魚 | `fresh` | 43 | 43 | 0 | 43 |
+| 熱帯淡水魚 | `tropical` | 36 | 36 | 0 | 36 |
+| ぬいぐるみ | `plush` | 3 | 3 | 0 | 3 |
+| その他 | `other` | 4 | 4 | 0 | 4 |
+| オブジェクト | `objects` | 27 | 27 | 0 | 27 |
+| **Total** | | **211** | **211** | **0** | **211** |
 
 Contact sheets (one per tab, preview PNGs in inventory order): `blends/lineup_sea.png` (1236x3186), `blends/lineup_reef.png` (1236x1066), `blends/lineup_fresh.png` (1236x1914), `blends/lineup_tropical.png` (1236x1702), `blends/lineup_plush.png` (744x218), `blends/lineup_other.png` (990x218), `blends/lineup_objects.png` (1236x1278).
 
 ## 海水魚 (sea) — 75 models, 75 OK / 0 FAIL
 
-Lineup: `blends/lineup_sea.png`  Source: `REPORT_PORT_01.md`
+Lineup: `blends/lineup_sea.png`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -108,7 +104,7 @@ Lineup: `blends/lineup_sea.png`  Source: `REPORT_PORT_01.md`
 
 ## 熱帯海水魚 (reef) — 23 models, 23 OK / 0 FAIL
 
-Lineup: `blends/lineup_reef.png`  Source: `REPORT_PORT_02.md`
+Lineup: `blends/lineup_reef.png`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -138,7 +134,7 @@ Lineup: `blends/lineup_reef.png`  Source: `REPORT_PORT_02.md`
 
 ## 淡水魚 (fresh) — 43 models, 43 OK / 0 FAIL
 
-Lineup: `blends/lineup_fresh.png`  Source: `REPORT_PORT_03.md`
+Lineup: `blends/lineup_fresh.png`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -188,7 +184,7 @@ Lineup: `blends/lineup_fresh.png`  Source: `REPORT_PORT_03.md`
 
 ## 熱帯淡水魚 (tropical) — 36 models, 36 OK / 0 FAIL
 
-Lineup: `blends/lineup_tropical.png`  Source: `REPORT_PORT_04.md`
+Lineup: `blends/lineup_tropical.png`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -231,7 +227,7 @@ Lineup: `blends/lineup_tropical.png`  Source: `REPORT_PORT_04.md`
 
 ## ぬいぐるみ (plush) — 3 models, 3 OK / 0 FAIL
 
-Lineup: `blends/lineup_plush.png`  Source: `REPORT_PORT_05.md`
+Lineup: `blends/lineup_plush.png`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -241,7 +237,7 @@ Lineup: `blends/lineup_plush.png`  Source: `REPORT_PORT_05.md`
 
 ## その他 (other) — 4 models, 4 OK / 0 FAIL
 
-Lineup: `blends/lineup_other.png`  Source: `REPORT_PORT_06.md`
+Lineup: `blends/lineup_other.png`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
@@ -252,7 +248,7 @@ Lineup: `blends/lineup_other.png`  Source: `REPORT_PORT_06.md`
 
 ## オブジェクト (objects) — 27 models, 27 OK / 0 FAIL
 
-Lineup: `blends/lineup_objects.png`  Source: `REPORT_PORT_07.md`
+Lineup: `blends/lineup_objects.png`
 
 | # | Japanese name | Tab | Kit id | .blend | Preview PNG | Status |
 |---|---|---|---|---|---|---|
