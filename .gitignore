@@ -1,0 +1,7 @@
+kits/
+*.log
+DONE_*.flag
+ALL_DONE.flag
+__pycache__/
+work/
+setup_repo.sh
